@@ -1,1 +1,16 @@
+Scope:
 
+The scope of the project is limited to analysing the Australian population data from 2015 to 2025, with particular focus on birth rates, death rates, and migration patterns, as these are the primary factors influencing population change. The scope was limited to Australia as over the past decade, many developed countries have experienced changes in fertility rates and ageing populations which can influence population growth. Understanding these trends is important because population size affects the economy, workforce, healthcare systems, housing demand, and government planning.
+
+
+Introduction:
+
+This notebook focuses on determining whether Australia is experiencing declining population growth and whether this trend is likely to continue in the foreseeable future. Australia’s population is constantly changing due to factors such as birth rates, death rates, and migration. Birth and death rates are essential indicators for understanding how populations grow or decline over time. For the purposes of this investigation, population refers to the number of individuals living within a country. The country of interest is Australia.
+
+This notebook uses statistical modelling techniques, including polynomial regression and bootstrapping, to analyse trends and evaluate possible future outcomes. While external factors such as economic conditions, government policy, and global events may influence future population changes, these factors are outside the scope of this project.
+
+This notebook will evaluate changes in Australia’s population over time. Migration will be concidered as a positive flux into the population as a way of further understanding the population model.
+
+Aim:
+
+To analyse trends in Australia’s population change over the past decade and evaluate whether the population could sustain itself without any positive influxes into the country.
